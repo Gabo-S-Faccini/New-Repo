@@ -1,3 +1,13 @@
 h1 {
   color: darkblue;
 }
+.box {
+  border: 5px solid red;
+  border-color: red;
+  height: 300px;
+  width: 400px;
+}
+
+.element {
+  font-size: 70px;
+}
